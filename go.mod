@@ -4,7 +4,7 @@ go 1.22.8
 
 require (
 	cloud.google.com/go/storage v1.43.0
-	github.com/fsouza/fake-gcs-server v1.48.0
+	github.com/fsouza/fake-gcs-server v1.52.2
 	github.com/in-toto/in-toto-golang v0.9.0
 	github.com/neo4j/neo4j-go-driver/v4 v4.4.7
 	github.com/secure-systems-lab/go-securesystemslib v0.8.0
